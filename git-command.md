@@ -19,4 +19,6 @@ git diff 文件格式说明，[link](https://www.jianshu.com/p/98829d4e996f)
 
 git reset --hard HEAD^  用remote端最新code盖掉index区域的改动（已经add到index的改动）
 
+git reset --hard 1094a 指定回到某个版本
+
 git cherry-pick
