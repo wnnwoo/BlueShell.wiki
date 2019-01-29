@@ -9,3 +9,5 @@ control + r # search the history command
 git commit -m "msg"
 git commit --amend # add the current file to the previous change list
 git push
+
+git bisect 查找是哪笔check-i导致的错误，请参考：http://www.ruanyifeng.com/blog/2018/12/git-bisect.html
