@@ -10,6 +10,6 @@ git commit -m "msg"
 git commit --amend # add the current file to the previous change list
 git push
 
-git bisect 查找是哪笔check-i导致的错误，请参考：http://www.ruanyifeng.com/blog/2018/12/git-bisect.html
+git bisect 是用二分法协助RD查找是哪笔check-in导致的错误的，请[参考](http://www.ruanyifeng.com/blog/2018/12/git-bisect.html)
 
 git diff 文件格式说明，[link](https://www.jianshu.com/p/98829d4e996f)
