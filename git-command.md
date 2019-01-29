@@ -16,3 +16,7 @@ git push
 git bisect 是用二分法协助RD查找是哪笔check-in导致的错误的，请[参考](http://www.ruanyifeng.com/blog/2018/12/git-bisect.html)
 
 git diff 文件格式说明，[link](https://www.jianshu.com/p/98829d4e996f)
+
+git reset --hard HEAD^  用remote端最新code盖掉index区域的改动（已经add到index的改动）
+
+git cherry-pick
