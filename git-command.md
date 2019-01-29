@@ -11,3 +11,5 @@ git commit --amend # add the current file to the previous change list
 git push
 
 git bisect 查找是哪笔check-i导致的错误，请参考：http://www.ruanyifeng.com/blog/2018/12/git-bisect.html
+
+git diff 文件格式说明，[link](https://www.jianshu.com/p/98829d4e996f)
