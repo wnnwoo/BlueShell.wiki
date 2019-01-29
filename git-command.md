@@ -35,3 +35,5 @@ fcdea80 (origin/master) HEAD@{1}: commit: fix build error
 94e2258 HEAD@{3}: commit: Run the scheme testing
 f305bac HEAD@{4}: commit: add generics test code
 4acfba7 HEAD@{5}: commit: Add error handle
+
+10. git checkout -- readme.txt 丢弃工作区的改动
