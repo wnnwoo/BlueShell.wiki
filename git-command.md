@@ -10,15 +10,15 @@ git add . -A
 3. control + r # search the history command
 
 4. git commit -s
-git commit -m "msg"
-git commit --amend # add the current file to the previous change list
-git push
+* git commit -m "msg"
+* git commit --amend # add the current file to the previous change list
+* git push
 
 5. git bisect 是用二分法协助RD查找是哪笔check-in导致的错误的，请[参考](http://www.ruanyifeng.com/blog/2018/12/git-bisect.html)
 
 6. git diff 文件格式说明，[link](https://www.jianshu.com/p/98829d4e996f)
 
-$ git diff HEAD -- readme.txt 
+*  git diff HEAD -- readme.txt 
 
 7. git reset --hard HEAD^  用remote端最新code盖掉index区域的改动（已经add到index的改动）
 
