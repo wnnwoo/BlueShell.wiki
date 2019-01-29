@@ -37,3 +37,5 @@ f305bac HEAD@{4}: commit: add generics test code
 4acfba7 HEAD@{5}: commit: Add error handle
 
 10. git checkout -- readme.txt 丢弃工作区的改动
+
+11. git reset HEAD readme.txt  暂存区的修改回退到工作区
