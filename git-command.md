@@ -1,4 +1,5 @@
 git log --pretty=oneline
+
 git rev-parse --git-dir #show the .git folder name
 git add .
 git add filename
