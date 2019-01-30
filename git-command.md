@@ -22,19 +22,19 @@ git add . -A
 
 7. git reset --hard HEAD^  用remote端最新code盖掉index区域的改动（已经add到index的改动）
 
-git reset --hard 1094a 指定回到某个版本
+* git reset --hard 1094a 指定回到某个版本
 
 8. git cherry-pick
 
 9. git reflog 查找使用过的git command
 
-Mac01:BlueShell wnnwoo$ git reflog
-894474c (HEAD -> master) HEAD@{0}: reset: moving to HEAD^
-fcdea80 (origin/master) HEAD@{1}: commit: fix build error
-894474c (HEAD -> master) HEAD@{2}: commit: update basic operation
-94e2258 HEAD@{3}: commit: Run the scheme testing
-f305bac HEAD@{4}: commit: add generics test code
-4acfba7 HEAD@{5}: commit: Add error handle
+* Mac01:BlueShell wnnwoo$ git reflog
+* 894474c (HEAD -> master) HEAD@{0}: reset: moving to HEAD^
+* fcdea80 (origin/master) HEAD@{1}: commit: fix build error
+* 894474c (HEAD -> master) HEAD@{2}: commit: update basic operation
+* 94e2258 HEAD@{3}: commit: Run the scheme testing
+* f305bac HEAD@{4}: commit: add generics test code
+* 4acfba7 HEAD@{5}: commit: Add error handle
 
 10. git checkout -- readme.txt 丢弃工作区的改动
 
