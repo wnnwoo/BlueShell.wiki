@@ -39,3 +39,7 @@ git add . -A
 10. git checkout -- readme.txt 丢弃工作区的改动
 
 11. git reset HEAD readme.txt  暂存区的修改回退到工作区
+
+12. git diff > abc.diff
+
+13. git apply abc.diff
