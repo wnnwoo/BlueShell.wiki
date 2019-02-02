@@ -1,5 +1,7 @@
 1. git log --pretty=oneline
 
+* git log -1
+
 2. git rev-parse --git-dir #show the .git folder name
 
 3. git add .
