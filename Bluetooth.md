@@ -1,0 +1,1 @@
+https://www.novelbits.io/bluetooth-5-advertisements/
